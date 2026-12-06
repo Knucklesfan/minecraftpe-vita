@@ -9,9 +9,7 @@ This repository contains a port of Minecraft Pocket Edition 0.6.1 to the followi
 to build it, make sure you have the latest VitaSDK from vitasdk.org
 
 ```
-cmake -DPLATFORM=vita -DPUBLISH=on -B build -S handheld/project
-cd build
-make -j$(nproc)
+docker run -it --rm -v "$PWD:/workspace" vitasdk/vitasdk:2026.08 /bin/bash -c "cmake -DPLATFORM=vita -DPUBLISH=on -B build -S handheld/project && cd build && make -j$(nproc)"
 ```
 
 If you want to build the demo; you can add the ``-DDEMO=on`` flag to the cmake line.
