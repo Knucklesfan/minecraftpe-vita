@@ -147,7 +147,6 @@ int ItemRenderer::getAtlasPos(const ItemInstance* item) {
 	int texId = _mapper[id];
 	if (texId != -2)
 		return texId;
-
 	switch(id) {
 		IRMAPCASE(6);
 		IRMAPCASE(17);
@@ -189,9 +188,9 @@ void ItemRenderer::renderGuiItem(Font* font, Textures* textures, const ItemInsta
 			//							it we're batching for saving the
 			//							buffer, this will fail miserably
 			t.endOverrideAndDraw();
-			glDisable2(GL_TEXTURE_2D);
-			fillRect(t, x, y, w, h, 0xff0000);
-			glEnable2(GL_TEXTURE_2D);
+			// glDisable2(GL_TEXTURE_2D);
+			// fillRect(t, x, y, w, h, 0x000000);
+			// glEnable2(GL_TEXTURE_2D);
 			renderGuiItemCorrect(font, textures, item, int(x), int(y));
 			t.beginOverride();
 		}
