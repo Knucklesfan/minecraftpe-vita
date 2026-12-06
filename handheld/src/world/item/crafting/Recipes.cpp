@@ -185,6 +185,10 @@ Recipes::Recipes()
 	//	definition(	'A', Item::milk,//
 	//				'B', Item::sugar,//
 	//				'C', Item::wheat, 'E', Item::egg));
+	addShapedRecipe(ItemInstance(Tile::hellSand, 4), //
+		"#", //
+
+		definition('#', Tile::dirt));
 
 	addShapedRecipe(ItemInstance(Item::sugar, 1), //
 		"#", //

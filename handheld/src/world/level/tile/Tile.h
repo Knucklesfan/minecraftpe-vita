@@ -370,6 +370,7 @@ public:
 	float gravity;
 	const Material* const material;
 	float friction;
+	float speedmodifier;
 
 //protected:
 	float destroySpeed;

@@ -12,6 +12,7 @@ ShovelItem::ShovelItem( int id, const Tier& tier )
 	d.push_back(Tile::topSnow);
 	d.push_back(Tile::snow);
 	d.push_back(Tile::clay);
+	d.push_back(Tile::hellSand);
 	d.push_back(Tile::farmland);
 	
 	setTiles(d);

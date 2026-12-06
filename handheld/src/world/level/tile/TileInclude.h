@@ -24,6 +24,7 @@
 #include "GravelTile.h"
 #include "HeavyTile.h"
 #include "IceTile.h"
+#include "HellSandTile.h"
 #include "InvisibleTile.h"
 #include "LadderTile.h"
 #include "LeafTile.h"

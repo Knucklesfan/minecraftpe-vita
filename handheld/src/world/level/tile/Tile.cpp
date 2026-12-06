@@ -1,3 +1,4 @@
+#include "HellSandTile.h"
 #include "TileInclude.h"
 #include "../Level.h"
 #include "../../entity/player/Player.h"
@@ -151,6 +152,7 @@ Tile* Tile::glowingObsidian = NULL;
 Tile* Tile::stairs_stoneBrickSmooth   = NULL;
 Tile* Tile::netherBrick   = NULL;
 Tile* Tile::netherrack   = NULL;
+Tile* Tile::hellSand   = NULL;
 Tile* Tile::stairs_netherBricks   = NULL;
 Tile* Tile::stairs_sandStone   = NULL;
 Tile* Tile::quartzBlock   = NULL;
@@ -233,7 +235,7 @@ void Tile::initTiles() {
 	fence		= (new FenceTile(85, 4))->init()->setDestroyTime(2.0f)->setExplodeable(5)->setSoundType(SOUND_WOOD)->setCategory(ItemCategory::Structures)->setDescriptionId("fence");
 
 	netherrack = (new Tile(87, 7 + 6 * 16, Material::stone))->init()->setDestroyTime(0.4f)->setSoundType(SOUND_STONE)->setDescriptionId("hellrock");
-	//hellSand = (new HellSandTile(88, 8 + 6 * 16, Material::sand))->init()->setDestroyTime(0.5f)->setSoundType(SOUND_SAND)->setDescriptionId("hellsand");
+	hellSand = (new HellSandTile(88, 8 + 6 * 16))->init()->setDestroyTime(0.4f)->setSoundType(SOUND_SAND)->setCategory(ItemCategory::Structures)->setDescriptionId("hellsand");
 
 	lightGem	= (new LightGemTile(89, 9 + 16 * 6, Material::glass))->init()->setDestroyTime(0.3f)->setCategory(ItemCategory::Structures)->setSoundType(SOUND_GLASS)->setLightEmission(1.0f)->setDescriptionId("lightgem");
 	invisible_bedrock = (new InvisibleTile(95, 0, Material::stone))->init()->setDestroyTime(-1)->setExplodeable(6000000);//->setSoundType(SOUND_SILENT);
@@ -326,6 +328,7 @@ Tile::Tile(int id, const Material* material)
 	category(-1),
 	gravity(1.0f),
 	friction(0.6f),
+	speedmodifier(1.0f),
 	soundType(&Tile::SOUND_NORMAL),
 	tmpBB(0,0,0,1,1,1),
 	xx0(0),yy0(0),zz0(0),
@@ -343,6 +346,7 @@ Tile::Tile( int id, int tex, const Material* material )
 	category(-1),
 	gravity(1.0f),
 	friction(0.6f),
+	speedmodifier(1.0f),
 	soundType(&Tile::SOUND_NORMAL),
 	tmpBB(0,0,0,1,1,1),
 	xx0(0),yy0(0),zz0(0),

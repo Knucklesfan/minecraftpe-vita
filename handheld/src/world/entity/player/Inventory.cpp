@@ -206,6 +206,8 @@ void Inventory::setupDefault() {
 		addItem(new ItemInstance(Tile::cloth, 1, 9));
 		addItem(new ItemInstance(Tile::cloth, 1, 8));
 		addItem(new ItemInstance(Tile::ladder));
+		addItem(new ItemInstance(Tile::hellSand));
+
 #ifdef RPI
 		addItem(new ItemInstance(Tile::torch));
 #else
