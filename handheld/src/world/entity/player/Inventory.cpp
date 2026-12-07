@@ -259,6 +259,7 @@ void Inventory::setupDefault() {
 
 	} else {
 		// Survival
+		/*
 		addItem(new ItemInstance(Item::ironIngot, 64));
 		addItem(new ItemInstance(Item::ironIngot, 34));
 		addItem(new ItemInstance(Tile::stonecutterBench));
@@ -272,7 +273,7 @@ void Inventory::setupDefault() {
 		addItem(new ItemInstance(Item::flintAndSteel));
 		addItem(new ItemInstance(Item::bucket));
 		// addItem(new ItemInstance(Item::egg, 16));
-
+		*/
 	}
 #endif
 
