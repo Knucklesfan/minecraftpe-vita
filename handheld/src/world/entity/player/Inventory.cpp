@@ -252,10 +252,12 @@ void Inventory::setupDefault() {
 #else
 		addItem(new ItemInstance(Item::sword_iron));
 #endif
-		addItem(new ItemInstance(Item::bow));
-		addItem(new ItemInstance(Item::sign));
+		// addItem(new ItemInstance(Item::bow));
+		// addItem(new ItemInstance(Item::sign));
+		addItem(new ItemInstance(Item::flintAndSteel));
+		addItem(new ItemInstance(Item::bucket));
+
 	} else {
-#if defined(WIN32)
 		// Survival
 		addItem(new ItemInstance(Item::ironIngot, 64));
 		addItem(new ItemInstance(Item::ironIngot, 34));
@@ -267,7 +269,9 @@ void Inventory::setupDefault() {
 		addItem(new ItemInstance(Item::coal, 31));
 		addItem(new ItemInstance(Tile::sand, 6));
 		addItem(new ItemInstance(Item::dye_powder, 23, DyePowderItem::PURPLE));
-#endif
+		addItem(new ItemInstance(Item::flintAndSteel));
+		addItem(new ItemInstance(Item::bucket));
+
 	}
 #endif
 

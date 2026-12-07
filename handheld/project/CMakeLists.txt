@@ -316,6 +316,8 @@ set(common_srcs
   ${HANDHELD}/world/item/PickaxeItem.cpp
   ${HANDHELD}/world/item/DyePowderItem.cpp
   ${HANDHELD}/world/item/BedItem.cpp
+  ${HANDHELD}/world/item/BucketItem.cpp
+
   ${HANDHELD}/world/item/crafting/ToolRecipes.cpp
   ${HANDHELD}/world/item/crafting/StructureRecipes.cpp
   ${HANDHELD}/world/item/crafting/FurnaceRecipes.cpp
