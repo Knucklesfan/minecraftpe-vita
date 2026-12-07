@@ -271,6 +271,7 @@ void Inventory::setupDefault() {
 		addItem(new ItemInstance(Item::dye_powder, 23, DyePowderItem::PURPLE));
 		addItem(new ItemInstance(Item::flintAndSteel));
 		addItem(new ItemInstance(Item::bucket));
+		// addItem(new ItemInstance(Item::egg, 16));
 
 	}
 #endif

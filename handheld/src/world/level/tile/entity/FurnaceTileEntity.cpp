@@ -226,13 +226,13 @@ int FurnaceTileEntity::getBurnDuration(const ItemInstance& itemInstance) {
 	//if (itemInstance == NULL) return 0;
 	if (itemInstance.isNull()) return 0;
 	int id = itemInstance.getItem()->id;
-
+	int data = itemInstance.getAuxValue();
 	if (id < 256 && Tile::tiles[id]->material == Material::wood)
 		return BURN_INTERVAL * 3 / 2;
 
 	if (id == Item::stick->id)  return BURN_INTERVAL / 2;
 	if (id == Item::coal->id)   return BURN_INTERVAL * 8;
-		//case Item::bucket_lava->id: return BURN_INTERVAL * 100;
+	if (id == Item::bucket->id && data == 10) return BURN_INTERVAL * 100;
 		//case Tile::sapling->id:     return BURN_INTERVAL / 2;
 		//case Item::blazeRod->id:    return BURN_INTERVAL * 12;
 
